@@ -31,6 +31,14 @@ Organized coursework, lab experiments, assignments, and classwork for **B.Tech C
 | 04 | `Assignment_04_Campus_Help_Desk` | Campus Help Desk app (+ `Assignment 4 FSD.pdf`) |
 | 05 | `Assignment_05_Notes_App` | College Notes Portal (search, filter, CRUD, JSON/Markdown/PDF export) |
 
+### `Class Projects/`
+
+| Folder | Description |
+|---|---|
+| `Portfolio` | Swiss-editorial full-stack Developer Portfolio (React + Express API) |
+| `Production API` | *Inventory Pulse* dark slate & cyan catalog dashboard (React + Express) |
+| `Student Form App` | *Campus Enrollment Desk* warm editorial registration portal (Express + JSON) |
+
 ### Other Folders
 
 - `Classwork/` — Daily JS/Node/Express practice files, `Express_html/`, `HTTPModule/`, and fixed `studentformapp/`

@@ -1,0 +1,12 @@
+{
+  "name": "campus-enrollment-desk",
+  "version": "1.0.0",
+  "description": "Class Project: Student enrollment portal with Express REST API and JSON persistence",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

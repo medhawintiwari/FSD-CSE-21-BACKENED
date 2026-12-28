@@ -1,0 +1,7 @@
+[
+  { "sku": "LAB-101", "title": "Mechanical Keyboard", "group": "Peripherals", "unitPrice": 3299, "stock": 14 },
+  { "sku": "LAB-102", "title": "USB-C Docking Hub", "group": "Accessories", "unitPrice": 2199, "stock": 6 },
+  { "sku": "LAB-103", "title": "27\" IPS Monitor", "group": "Displays", "unitPrice": 15499, "stock": 4 },
+  { "sku": "LAB-104", "title": "Wireless Ergonomic Mouse", "group": "Peripherals", "unitPrice": 1499, "stock": 22 },
+  { "sku": "LAB-105", "title": "Noise-Canceling Headset", "group": "Audio", "unitPrice": 4899, "stock": 3 }
+]

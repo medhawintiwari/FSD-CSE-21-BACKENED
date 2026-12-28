@@ -1,22 +1,22 @@
 services:
-  mongo:
+  database:
     image: mongo:7
-    container_name: exp11-mongo
+    container_name: cse21-exp11-db
     ports:
       - "27018:27017"
     volumes:
-      - mongo_data:/data/db
+      - db_storage:/data/db
 
-  api:
+  web-api:
     build: .
-    container_name: exp11-api
+    container_name: cse21-exp11-app
     ports:
       - "3011:3011"
     environment:
       - PORT=3011
-      - MONGO_URI=mongodb://mongo:27017/studentDB
+      - MONGO_URI=mongodb://database:27017/studentDB
     depends_on:
-      - mongo
+      - database
 
 volumes:
-  mongo_data:
+  db_storage:

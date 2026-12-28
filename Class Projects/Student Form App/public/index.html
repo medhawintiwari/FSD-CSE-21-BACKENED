@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Enrollment Desk</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ABES &bull; CSE-21</p>
+        <h1>Campus Enrollment Desk</h1>
+      </div>
+      <div class="counter-pill">
+        <span id="totalBadge">0</span> enrolled
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card form-panel">
+        <h2>Register Student</h2>
+        <form id="enrollmentForm">
+          <label>Full Name
+            <input name="fullName" type="text" placeholder="e.g. Rohan Kulkarni" required />
+          </label>
+          <label>University Roll No
+            <input name="rollCode" type="text" placeholder="e.g. 250032001000801" required />
+          </label>
+          <div class="split">
+            <label>Branch
+              <select name="branch">
+                <option value="CSE">CSE</option>
+                <option value="IT">IT</option>
+                <option value="ECE">ECE</option>
+                <option value="ME">ME</option>
+                <option value="EE">EE</option>
+              </select>
+            </label>
+            <label>Semester
+              <select name="semester">
+                <option value="1">Sem 1</option>
+                <option value="2">Sem 2</option>
+                <option value="3" selected>Sem 3</option>
+                <option value="4">Sem 4</option>
+                <option value="5">Sem 5</option>
+                <option value="6">Sem 6</option>
+                <option value="7">Sem 7</option>
+                <option value="8">Sem 8</option>
+              </select>
+            </label>
+          </div>
+          <label>College Email
+            <input name="email" type="email" placeholder="student@abes.edu.in" required />
+          </label>
+          <button type="submit" class="btn-submit">Save Enrollment</button>
+          <p id="formMessage" class="feedback" role="status"></p>
+        </form>
+      </section>
+
+      <section class="card roster-panel">
+        <div class="roster-head">
+          <h2>Student Roster</h2>
+          <div class="filters">
+            <input id="searchBox" type="search" placeholder="Search name, roll, email..." />
+            <select id="branchFilter">
+              <option value="ALL">All Branches</option>
+              <option value="CSE">CSE</option>
+              <option value="IT">IT</option>
+              <option value="ECE">ECE</option>
+              <option value="ME">ME</option>
+              <option value="EE">EE</option>
+            </select>
+          </div>
+        </div>
+        <div id="rosterList" class="roster-list"></div>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

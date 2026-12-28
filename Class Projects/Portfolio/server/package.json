@@ -1,0 +1,13 @@
+{
+  "name": "medhawin-portfolio-api",
+  "version": "1.0.0",
+  "description": "Class Project: Full-stack Developer Portfolio Express API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

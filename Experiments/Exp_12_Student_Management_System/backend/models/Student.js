@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 
-const smsStudentSchema = new mongoose.Schema(
+const enrolledStudentSchema = new mongoose.Schema(
   {
     name: { type: String, required: true, trim: true },
     rollNo: { type: Number, required: true, unique: true },
@@ -12,4 +12,4 @@ const smsStudentSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-module.exports = mongoose.model("SmsStudent", smsStudentSchema, "sms_students");
+module.exports = mongoose.model("EnrolledStudent", enrolledStudentSchema, "enrolled_students");
