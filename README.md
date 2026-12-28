@@ -33,8 +33,7 @@ Organized coursework, lab experiments, assignments, and classwork for **B.Tech C
 
 ### Other Folders
 
-- `Classwork/` — Daily JS/Node/Express practice files and fixed `studentformapp/`
-- `ST/CSE-21-BACKEND-2026/` — Existing training repository (kept intact)
+- `Classwork/` — Daily JS/Node/Express practice files, `Express_html/`, `HTTPModule/`, and fixed `studentformapp/`
 
 ## Quick Start
 
