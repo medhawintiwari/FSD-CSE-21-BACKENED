@@ -45,3 +45,12 @@ npm start
 ```
 
 Check each subfolder's `README.md` for full-stack apps (backend + frontend or Docker).
+
+## Author
+
+**Medhawin Tiwari**  
+**250032001000712**  
+B.Tech – Computer Science and Engineering (CSE 21)  
+ABES Engineering College
+
+- GitHub: [medhawintiwari](https://github.com/medhawintiwari)
