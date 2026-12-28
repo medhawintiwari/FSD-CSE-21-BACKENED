@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Form</title>
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 520px; margin: 40px auto; line-height: 1.5;">
+  <h1>Student Registration Form</h1>
+  <form action="/addStudent" method="POST" style="display: grid; gap: 12px;">
+    <label>
+      Student Name
+      <input type="text" name="name" required style="width: 100%; padding: 6px;" />
+    </label>
+    <label>
+      Roll Number
+      <input type="text" name="rollno" required style="width: 100%; padding: 6px;" />
+    </label>
+    <label>
+      Branch
+      <input type="text" name="branch" required style="width: 100%; padding: 6px;" />
+    </label>
+    <button type="submit" style="padding: 8px 14px; cursor: pointer;">Add Student</button>
+  </form>
+  <p><a href="/students">View Registered Students (JSON)</a></p>
+</body>
+</html>

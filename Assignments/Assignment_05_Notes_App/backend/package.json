@@ -1,0 +1,14 @@
+{
+  "name": "assignment-05-notes-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API for College Notes Portal with persistent JSON storage",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

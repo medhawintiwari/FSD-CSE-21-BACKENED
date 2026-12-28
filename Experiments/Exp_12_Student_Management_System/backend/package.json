@@ -1,0 +1,15 @@
+{
+  "name": "exp-12-sms-backend",
+  "version": "1.0.0",
+  "description": "Experiment 12: Student Management System backend (Express + Mongoose)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0"
+  }
+}

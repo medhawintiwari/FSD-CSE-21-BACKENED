@@ -1,0 +1,14 @@
+{
+  "name": "express_html",
+  "version": "1.0.0",
+  "description": "Express server serving separate HTML pages using fs",
+  "license": "ISC",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

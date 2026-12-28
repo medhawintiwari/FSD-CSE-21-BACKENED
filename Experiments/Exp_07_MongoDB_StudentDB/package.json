@@ -1,0 +1,13 @@
+{
+  "name": "exp-07-mongodb-studentdb",
+  "version": "1.0.0",
+  "description": "Experiment 7: Create studentDB database and students collection in MongoDB",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongodb": "^7.0.0"
+  }
+}

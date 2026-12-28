@@ -1,23 +1,19 @@
+// Day 5: Reading student.json with async/await (works in both Node.js and browser)
+const fs = require("fs/promises");
+const path = require("path");
+
 async function getStudents() {
   try {
-    const response = await fetch("./student.json");
+    const filePath = path.join(__dirname, "student.json");
+    const raw = await fs.readFile(filePath, "utf8");
+    const data = JSON.parse(raw);
 
-    if (!response.ok) {
-      throw new Error("Failed to load student.json");
-    }
-
-    const data = await response.json();
-
-    console.log(data);
-
+    console.log(`Loaded ${data.students.length} students:`);
     data.students.forEach((student) => {
-      console.log(
-        `ID: ${student.id}, Name: ${student.name}, Age: ${student.age}`
-      );
+      console.log(`ID: ${student.id}, Name: ${student.name}, Age: ${student.age}`);
     });
-
   } catch (error) {
-    console.error("Error:", error.message);
+    console.error("Error loading student.json:", error.message);
   }
 }
 

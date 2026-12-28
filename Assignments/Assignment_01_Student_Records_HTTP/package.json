@@ -1,0 +1,10 @@
+{
+  "name": "assignment-01-student-records-http",
+  "version": "1.0.0",
+  "description": "Assignment 1: Student Record Management using core Node.js http and fs modules",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}

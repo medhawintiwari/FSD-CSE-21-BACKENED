@@ -1,0 +1,15 @@
+{
+  "name": "exp-10-mongoose-mvc-api",
+  "version": "1.0.0",
+  "description": "Experiment 10: Modular MVC Express + Mongoose Student REST API",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0"
+  }
+}

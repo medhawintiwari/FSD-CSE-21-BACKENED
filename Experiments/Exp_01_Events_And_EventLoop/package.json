@@ -1,0 +1,13 @@
+{
+  "name": "exp-01-events-and-event-loop",
+  "version": "1.0.0",
+  "description": "Experiment 1: Custom EventEmitter, DOM-style bubbling events, and Node.js Event Loop phases",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "emitter": "node 1_custom_event_emitter.js",
+    "dom-events": "node 2_dom_like_events.js",
+    "event-loop": "node 3_event_loop_visualization.js"
+  },
+  "license": "ISC"
+}

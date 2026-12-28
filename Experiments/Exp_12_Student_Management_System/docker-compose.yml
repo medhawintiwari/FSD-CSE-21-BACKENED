@@ -1,0 +1,22 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: exp12-sms-mongo
+    ports:
+      - "27019:27017"
+    volumes:
+      - sms_data:/data/db
+
+  app:
+    build: .
+    container_name: exp12-sms-app
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGO_URI=mongodb://mongo:27017/studentDB
+    depends_on:
+      - mongo
+
+volumes:
+  sms_data:

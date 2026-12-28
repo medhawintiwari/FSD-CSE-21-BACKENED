@@ -1,0 +1,14 @@
+{
+  "name": "assignment-03-product-api-backend",
+  "version": "1.0.0",
+  "description": "Express REST API backend for Product Management System",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
